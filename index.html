@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Pharmacy | Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>💊 My Pharmacy</h1><p>Your health, our priority</p></header>
+  <nav>
+    <a href="#">Home</a><a href="#products">Products</a>
+    <a href="#about">About Us</a><a href="#contact">Contact</a>
+  </nav>
+  <section class="hero">
+    <h2>Welcome to Our Pharmacy</h2>
+    <p>Find the medicines and healthcare products you need.</p>
+  </section>
+  <main id="products">
+    <h2>Our Products</h2>
+    <div class="filters">
+      <input id="search" type="text" placeholder="Search medicines..." aria-label="Search medicines">
+      <select id="category" aria-label="Filter by category"><option value="">All Categories</option></select>
+    </div>
+    <div id="product-list" class="product-grid"><p>Loading products...</p></div>
+  </main>
+  <section id="about"><h2>About Us</h2><p>We provide healthcare products to support your wellbeing.</p></section>
+  <footer id="contact"><p>Contact our pharmacy for more information.</p><p>&copy; 2026 My Pharmacy. All rights reserved.</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>

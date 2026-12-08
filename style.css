@@ -1,0 +1,26 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f9f6;color:#333;line-height:1.5}
+header{background:#087f5b;color:white;text-align:center;padding:25px}
+header h1{margin-bottom:8px}
+nav{background:#065f46;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 15px;font-weight:bold}
+nav a:hover{text-decoration:underline}
+.hero{text-align:center;padding:65px 20px;background:#d8f3dc}
+.hero h2{color:#087f5b;margin-bottom:15px}
+main{padding:35px 6%;min-height:300px}
+main h2{text-align:center;margin-bottom:25px}
+.filters{display:flex;gap:15px;margin-bottom:30px}
+.filters input,.filters select{padding:12px;border:1px solid #ccc;border-radius:6px;width:100%;background:white;font-size:1rem}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.product-card{background:white;border-radius:10px;padding:18px;box-shadow:0 3px 10px #00000015}
+.product-card img{width:100%;height:170px;object-fit:contain;margin-bottom:15px}
+.product-card h3{color:#087f5b;margin-bottom:10px}
+.product-card p{margin:8px 0;overflow-wrap:anywhere}
+.price{font-weight:bold;color:#087f5b;font-size:18px}
+.stock{color:#16803c;font-weight:bold}
+.out-stock{color:#c62828;font-weight:bold}
+.prescription{color:#b45309;font-weight:bold}
+#about{text-align:center;padding:40px 20px;background:#d8f3dc}
+#about h2{margin-bottom:15px}
+footer{background:#065f46;color:white;text-align:center;padding:25px}
+@media(max-width:600px){.filters{flex-direction:column}nav a{display:inline-block;margin:8px}}
